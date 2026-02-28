@@ -1,0 +1,185 @@
+.plans-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Plan Card */
+.plan-card {
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.plan-card.expanded {
+  border-color: var(--primary);
+}
+
+.plan-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.plan-card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.plan-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.plan-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.plan-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.expand-icon {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  transition: transform 0.3s;
+}
+
+/* Plan Card Body */
+.plan-card-body {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.3s ease;
+}
+
+.inline-day {
+  padding: 12px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.inline-day h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.inline-day h4 span {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.inline-exercises {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inline-ex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 0.88rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.inline-ex:last-child {
+  border-bottom: none;
+}
+
+.inline-ex-name {
+  font-weight: 500;
+}
+
+.inline-ex-detail {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.inline-rest {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 8px;
+}
+
+.inline-meal {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.inline-meal:last-child {
+  border-bottom: none;
+}
+
+.inline-meal-type {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--accent-orange);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.inline-meal-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.inline-item {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  padding: 2px 8px;
+  background: var(--bg-input);
+  border-radius: 4px;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .plan-card-header {
+    flex-direction: column;
+  }
+
+  .plan-card-actions {
+    align-self: flex-end;
+  }
+
+  .inline-ex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+}
